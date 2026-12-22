@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://profile-counter.deno.dev/aernw/count.svg" alt="Profile Counter" />
-</p>
-
 <!--START_SECTION:random_gif-->
 <div align="center" style="position: relative;">
   <img src="./assets/walking.gif" alt="Random GIF" width="900"/>
