@@ -32,7 +32,7 @@
 <!--END_SECTION:activity-->
 
 
-## 🤝 Connect with Me
+## Connect with Me
 
 <div align="center">
   <a href="https://github.com/aernw" target="_blank">
